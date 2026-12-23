@@ -111,6 +111,8 @@ The installer keeps `config.json` and any files you added. If you edited a skill
 
 Run `python install.py status`. A second copy can hide the new one: Claude Code prefers a personal copy over a project copy, and Antigravity prefers `~/.gemini/config/skills/` over `~/.agents/skills/`. Codex lists both copies.
 
+**Codex on Windows says it cannot run Python.** Its sandbox can block a Python installed in your user folder. Codex then uses its bundled Python or reads the lesson files directly, so answers still work. Approving the command when Codex asks also works.
+
 ## Development
 
 ```bash

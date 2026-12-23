@@ -1,0 +1,34 @@
+name: test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+        python: ["3.9", "3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Installer and release
+        run: python -m unittest discover -s tests -v
+      - name: Skill
+        run: python skills/ict-2022-mentor/scripts/test_lookup.py -v
+      - name: Documented install, then use from another folder
+        shell: bash
+        run: |
+          python install.py
+          python install.py status
+          cd "$RUNNER_TEMP"
+          for d in .claude .agents; do
+            python ~/$d/skills/ict-2022-mentor/scripts/lookup.py check
+            python ~/$d/skills/ict-2022-mentor/scripts/lookup.py quiz 41
+          done

@@ -1,4 +1,5 @@
 .gitattributes
+.github/workflows/test.yml
 .gitignore
 CHANGELOG.md
 README.md

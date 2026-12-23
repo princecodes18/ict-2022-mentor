@@ -9,7 +9,7 @@ Answer from the 41 lessons, and show where each claim comes from. The skill carr
 
 ## Find the evidence
 
-Run `python scripts/lookup.py <command>` (standard library only, read-only; use this skill's directory in the path; `python3` where `python` is missing).
+Run `python scripts/lookup.py <command>` (standard library only, read-only; use this skill's directory in the path; `python3` where `python` is missing). If a sandbox blocks Python, use the client's bundled Python, or read the files in `references/` directly.
 
 | Need | Command |
 |---|---|
