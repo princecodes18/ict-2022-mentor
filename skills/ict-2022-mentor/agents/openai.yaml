@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICT 2022 Mentor"
+  short_description: "Study, chart lookup and drills for the 2022 ICT Mentorship"
+  default_prompt: "Use $ict-2022-mentor to quiz me on Episode 2, one question at a time."

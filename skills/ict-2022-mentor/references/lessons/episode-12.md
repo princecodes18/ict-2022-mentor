@@ -1,0 +1,25 @@
+# Episode 12: Market Structure For Precision Technicians (Advanced Price Action Theory)
+
+Recorded: Thu 24 Feb 2022 (setup 16–18 Feb) · Market: NQ · Evidence: hindsight
+
+**Core lesson.** Rank swings by what they did: a swing made while filling an imbalance is an intermediate-term high or low, and the trade idea lives or dies on it.
+
+- **Two questions only.** Is price likely to go for stops above highs or below lows, or to rebalance an imbalance above or below? He ignores harmonics, Elliott waves and other patterns. (E12:S9, E12:S10, E12:S87, E12:3.7) _Asked as: what does ICT ask before opening a chart_
+- **Daily is the parent.** Lower-timeframe swings are subordinate to the daily. The daily gap decides which hourly high is long-term and must hold. Keep the outlook to about five days. (E12:S14, E12:S16, E12:S17, E12:S30, E12:S42, E12:S74, E12:S75) _Asked as: why does the daily chart matter more than my 5 minute_
+- **Rebalance rule.** When price fills an imbalance, the swing made there is an intermediate-term high (after a down gap) or low (after an up gap). He calls this the main definition; the other is a short-term high with lower ones beside it. (E12:S20, E12:S21, E12:S25, E12:S55, E12:3.2) _Asked as: two definitions of intermediate term high_
+- **Weak intermediate-term high.** If the high made by the rebalance is not above the neighbouring short-term highs, the market is very weak. He presents this as his own addition to Larry Williams. (E12:S24, E12:S32, E12:S33, E12:S51, E12:3.3) _Asked as: intermediate high lower than the short term high next to it_
+- **Key level cancels the idea.** Bearish: the next short-term high should be below the rebalance high. If price trades above it, cancel and step aside; do not force another entry or reverse. Small overshoots of an entry level are normal. (E12:S56, E12:S63, E12:S68, E12:S70) _Asked as: when is my bearish idea wrong_
+- **Order block is a series.** All consecutive up-close candles before the fall form the bearish block, not only the last one. Mirror for bullish. (E12:S34, E12:S35, E12:S59, E12:S65, E12:3.4) _Asked as: is the order block only the last candle_
+- **Aggressive or confirmed entry.** Aggressive: sell a small gap inside the forming block with no swing low broken, stop above the high that made it. Confirmed: sell the return to the gap under the block after the break, stop above that candle. The aggressive one needs a weak high and a bearish daily. (E12:S37, E12:S50, E12:S53, E12:S54, E12:S57, E12:S61) _Asked as: difference between aggressive and confirmation entry_
+- **Which break counts.** A lost short-term low is not enough; losing an intermediate-term low is a significant break. A small-chart break can also be only a dip into a higher-timeframe discount. (E12:S29, E12:S41, E12:S43) _Asked as: when is a market structure break significant_
+- **Projection from the failing high.** Anchor from the intermediate-term high (14,645) to the long-term low (14,381), not the highest high. He uses −0.5, −1 and −1.5; −1.5 was 13,985, near the low. These are multiples of the range, which he calls standard deviations. (E12:S44, E12:S45, E12:S46, E12:3.5) _Asked as: how do I project a target with fib_
+- **Institutional order flow.** In a fall, up-close candles should cap price; in a rise, down-close candles should support it. A dip through one is acceptable only if a nearby short-term low is being run. (E12:S64, E12:S66, E12:S67, E12:S69, E12:S71, E12:3.6) _Asked as: how do I know the move is still good_
+- **Timeframe roles.** Daily gives the logic, hourly the frame, 15-minute the entry; go to 5–1 minute only to cut risk. Marking every swing on every chart is overkill. (E12:S36, E12:S38, E12:S40, E12:S62, E12:S84) _Asked as: what is each timeframe used for_
+- **False bull flag.** A flag or triangle under an important high that held is something he fades; the ranks of the swings suggest the side. (E12:S15, E12:S18, E12:S19, E12:S22) _Asked as: is this a bull flag_
+- **One-sided test.** Trade only when one side is easy to argue and the other is a stretch. If both are easy, stay out. (E12:S79) _Asked as: I can argue both bullish and bearish_
+- **Neutral is a position.** After the target was reached and price returned above the old low he said he did not know, and stopped trading for the rest of February. (E12:S5, E12:S76, E12:S77, E12:S78, E12:S83, E12:3.8) _Asked as: when should I not trade_
+- **Algorithm as a premise.** He says it cannot see your stop but knows where stops sit, by swing rank. This is his explanation, not something shown to be proven; he invites testing. [instructor and note-taker] (E12:S47, E12:S48, E12:S49, E12:S86, E12:S88) _Asked as: does the algorithm see my stop loss_
+- **Why fast candles get refilled.** A one-sided day skipped prices, so a return is likely, not certain or immediate. (E12:S85) _Asked as: why does price come back to a fair value gap_
+- **Homework.** On old charts, label each rebalance swing and see whether price respects it. (E12:S7, E12:S60, E12:S73) _Asked as: how do I practise market structure_
+
+Common mistakes: E12:P6. Revision: E12:P7.

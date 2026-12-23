@@ -1,0 +1,21 @@
+# Episode 1: Expectations Going Forward: the "Demo Baller" Goes Live, a Stripped-Down Model for Beginners, Mindset and Responsibility, and the Schedule
+
+Recorded: Wed 19 Jan 2022 · Market: /ESH22 2-min · Evidence: live trade + talk
+
+**Core lesson.** Expectations before any technique: who the course is for, why the model is deliberately small, what live money does to behaviour, and one small live ES trade.
+
+- **Judge by a week, not by perfection.** Test the ideas on your own charts and look for consistency over a week. He says no trader or teacher is right every time; setups repeat with similar features but are never identical copies. (E1:S4, E1:S11) _Asked as: how should I judge whether this works_
+- **A deliberately small model.** The free model is stripped down for beginners, first of all his daughter, so it is clear what to do and when to do nothing. Too many tools lead to analysis paralysis: hesitation from having too much to decide. (E1:S6, E1:S7, E1:S9, E1:3.4) _Asked as: too many concepts and I freeze_
+- **Yearner, learner, earner.** Three stages: people who have not traded or have failed, then structured learners, then earners at their own pace. Many who start will not finish. (E1:S5, E1:S12, E1:S13) _Asked as: stages of the mentorship_
+- **His levels are study material.** He marks in advance where price may be drawn so you can study it. It is not a setup or a signal. Work it out first, then check yourself against him; depending on his calls stunts growth. (E1:S12, E1:S16, E1:S41) _Asked as: can I trade the levels he posts_
+- **Drills decide results.** Some students fail and others do very well with the same material; he calls it an individual process. Skipping the homework reduces results. (E1:S17, E1:S18) _Asked as: do I have to do the homework_
+- **Proof: live account, MT4 and replay.** He uses a regulated live account because MT4 results can be edited afterwards. Replay shows only finished candles and cannot take real entries, so moves called as they happen are stronger evidence. MT4/MT5 remain fine for learning. (E1:S15, E1:S19, E1:S21, E1:S22, E1:S23) _Asked as: why is replay weaker evidence than live_
+- **What live money changes.** In demo a loss costs nothing; live, every tick matters. A win can be more dangerous than a loss because you want another, which opens the door to overtrading and over-leveraging. (E1:S8, E1:S26, E1:3.2) _Asked as: why is winning dangerous_
+- **Own the result.** Whoever acts owns the profit or the loss. He thinks finding an idea that repeats about once a week is learnable, and labels that his belief rather than a fact. (E1:S16, E1:S27) _Asked as: who is responsible for my losses_
+- **Handles, ticks and micros.** One handle is one full index point, or four ticks. ES is $12.50 a tick and $50 a handle; the micro is one tenth, $5 a handle. Use micros if you lack margin for a full contract. (E1:S33, E1:S34, E1:S36, E1:S38, E1:4.1) _Asked as: what is a handle worth on ES_
+- **Precision belongs to direction and target.** Live example, Wed 19 Jan 2022, ES: long 4,567.75, out 4,573.75 as price ran the buy stops above a short-term high near 4,572.5. He did not need the exact low: bias and objective need precision, the entry can be forgiving. OTE is only named here. [instructor and note-taker] (E1:S32, E1:S34, E1:3.3) _Asked as: do I need the perfect entry price_
+- **Clean charts and the liquidity matrix.** A few lines are enough: a level you want breached and a level you want reached. The matrix is buy-side above, sell-side below. (E1:S39) _Asked as: what should be drawn on my chart_
+- **One good setup a week.** The aim is at least one good setup a week and roughly 25 ES handles, not home runs. The income examples are arithmetic that ignores losses and costs, not a forecast. [instructor and note-taker] (E1:S36, E1:S40) _Asked as: how many trades a week are enough_
+- **Scaling and other markets.** Taught on index futures, but he says it scales to other timeframes and works in forex. CFDs are an alternative only outside the US, where US residents cannot use them. (E1:S9, E1:S11, E1:S28, E1:S37) _Asked as: can I use this in forex or on other timeframes_
+
+Common mistakes: E1:P6. Revision: E1:P7.
